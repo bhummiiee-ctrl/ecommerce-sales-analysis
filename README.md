@@ -119,3 +119,24 @@ Predict daily sales for the next 30 days using historical order data (1,237 days
 ### Limitation (honest note)
 Linear regression captures the **general growth trend** but ignores **seasonality** (Q4 holiday spikes, promotions). A production model would use SARIMA or Prophet to capture seasonal patterns.
 
+---
+
+## 🗄️ SQL Analysis
+
+Loaded the 9,994-row dataset into a local **SQLite** database and ran business queries using SQL.
+
+### Skills Demonstrated
+- `SELECT`, `WHERE`, `GROUP BY`, `ORDER BY`
+- `JOIN` (multi-table analysis with sales targets)
+- `CASE WHEN` (conditional business logic)
+
+### Key SQL Findings
+| Region | Total Sales | Profit | Margin | Status |
+|--------|-------------|--------|--------|--------|
+| West | $725K | $108K | 14.9% | ✅ Healthy |
+| East | $679K | $91.5K | 13.5% | ✅ Healthy |
+| South | $392K | $46.7K | 11.9% | ⚠️ Watch |
+| Central | $501K | $39.7K | **7.9%** | ❌ Needs Attention |
+
+**Insight:** South missed its $450K sales target by $58K; Central missed its $550K target by $49K **and** has the lowest profit margin. Central needs both a volume push and a margin fix.
+
