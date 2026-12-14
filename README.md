@@ -98,3 +98,24 @@ pip install -r requirements.txt
 
 jupyter notebook
 
+---
+
+## 🤖 Machine Learning: Sales Forecasting
+
+### Goal
+Predict daily sales for the next 30 days using historical order data (1,237 days).
+
+### Approach
+- Aggregated 9,994 order records into daily sales totals
+- Built a **Linear Regression** model (scikit-learn) using day-index as feature
+- Forecasted the next 30 days and visualized actual vs. predicted trend
+
+### Results
+- **Predicted 30-day total:** $76,835 (~$2,561/day average)
+- **Trend direction:** Upward — daily sales growing over time
+
+![Sales Forecast](sales_forecast.png)
+
+### Limitation (honest note)
+Linear regression captures the **general growth trend** but ignores **seasonality** (Q4 holiday spikes, promotions). A production model would use SARIMA or Prophet to capture seasonal patterns.
+
