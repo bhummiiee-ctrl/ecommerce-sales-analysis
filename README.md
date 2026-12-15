@@ -140,3 +140,21 @@ Loaded the 9,994-row dataset into a local **SQLite** database and ran business q
 
 **Insight:** South missed its $450K sales target by $58K; Central missed its $550K target by $49K **and** has the lowest profit margin. Central needs both a volume push and a margin fix.
 
+
+---
+
+## 📊 Power BI Dashboard
+
+Built an interactive sales dashboard in **Power BI Desktop** using the same Superstore dataset.
+
+![Dashboard Screenshot](dashboard_screenshot.png)
+
+### Features
+- **3 KPI Cards**: Total Sales ($2.30M), Total Profit ($286.40K), Total Orders (9,994)
+- **Clustered Bar Chart**: Profit by Region
+- **Clustered Column Chart**: Sales by Category
+- **Slicer**: Interactive Region filter
+
+### File
+- `Superstore_Dashboard.pbix` — Power BI Desktop project file
+
